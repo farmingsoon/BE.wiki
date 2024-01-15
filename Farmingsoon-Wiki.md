@@ -1,4 +1,4 @@
-Welcome to the Farmingsoon wiki!
+Welcome to the Farmingsoon wiki!https://github.com/farmingsoon/BE/wiki/_new
 
 ## 목차
 
